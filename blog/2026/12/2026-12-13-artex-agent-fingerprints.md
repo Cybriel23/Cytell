@@ -1,5 +1,5 @@
 ---
-title: "ARTEX, 4 weeks ater: From exposed consoles to government breaches, and the fingerprints left behind"
+title: "ARTEX, 4 weeks later: From exposed consoles to government breaches, and the fingerprints left behind"
 date: 2026-12-13
 author: Cytell Threat Intelligence
 tags: [threat-intelligence, ARTEX, agentic-AI, detection-engineering, IOCs, NemesIIS]
